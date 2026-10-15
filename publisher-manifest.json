@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "c3ea49a4775bdffd29a9861e",
+  "owner": "bjdqkn",
+  "repo": "page-3cf09fbe7b87a91d93b97a05",
+  "title": "clash下载",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3cf09fbe7b87a91d93b97a05",
+      "a": "clash下载",
+      "b": "",
+      "entity": "clash下载",
+      "brand": "clash下载",
+      "separator": "",
+      "path": "index.html",
+      "hash": "52ec36e02d3c82a8cf90ffdb1620c91583b29c4a1ba61747f5b558ae4e61fda7",
+      "content": {
+        "keyword1": "clash下载",
+        "keyword2": "",
+        "primary_entity": "clash下载",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clash下载介绍机场订阅、客户端获取与网络加速的使用方式，说明基础版、旗舰版和团队版的流量与设备差异，并给出分步操作与常见问题。",
+          "AI_DESCRIPTION": "clash下载介绍机场订阅、客户端获取与网络加速的使用方式，说明基础版、旗舰版和团队版的流量与设备差异，并给出分步操作与常见问题。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*,*::before,*::after{box-sizing:border-box}html{overflow-x:hidden}body{margin:0;background:#f3f1f7;color:#221c33;font-family:\"Segoe UI\",\"PingFang SC\",\"Noto Sans SC\",\"Microsoft YaHei\",sans-serif;font-size:17px;line-height:1.75}main{max-width:760px;margin:0 auto;padding:20px 16px 48px}a{color:#5b21b6;text-decoration:none}a:hover{text-decoration:underline}header,section,footer{margin:0 0 18px}header,section,footer,.card,.step{background:#fff;border:1px solid #e4dff0;border-radius:14px}header,section,footer{padding:18px 16px}.eyebrow{margin:0 0 8px;color:#6d28d9;font-size:14px;font-weight:700}h1{margin:0 0 10px;font-size:1.85rem;line-height:1.3;color:#3b176b}h2{margin:0 0 12px;font-size:1.35rem;line-height:1.35;color:#3b176b}h3{margin:0 0 8px;font-size:1.08rem;color:#4c1d95}p,li{margin:0 0 10px}ul,ol{margin:0;padding-left:1.2rem}.lead{font-size:1.05rem}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}nav a, .btn{display:inline-block;padding:8px 12px;border-radius:999px;background:#f3e8ff;color:#4c1d95;font-weight:700}.grid{display:grid;gap:12px}.card{padding:14px}.featured{border:2px solid #6d28d9;background:#faf7ff}.price{margin:0;font-size:1.45rem;font-weight:800;color:#5b21b6}.subprice{color:#5c5470;font-size:.95rem}.steps{display:grid;gap:12px;counter-reset:step}.step{padding:14px 14px 14px 16px;border-left:6px solid #7c3aed}.step h3::before{counter-increment:step;content:counter(step) \". \";color:#6d28d9}#faq{background:#f7f2ff;border-color:#d8c7f5}details{background:#fff;border:1px solid #e4dff0;border-radius:12px;padding:10px 12px;margin:0 0 10px}summary{cursor:pointer;font-weight:700;color:#3b176b}details p{margin:8px 0 0}footer{color:#4b4560;font-size:.95rem}.note{background:#f6f3fb;border-radius:10px;padding:10px 12px}@media (max-width:360px){body{font-size:16px}h1{font-size:1.55rem}}</style><main><header><p class=\"eyebrow\">官网说明 · 客户端与订阅</p><h1>clash下载</h1><p class=\"lead\">clash下载把机场订阅、客户端获取和日常网络加速放在同一套说明里。页面按选套餐、安装客户端、导入订阅、选择线路的顺序说明，方便手机上直接阅读。</p><nav><a href=\"#about\">品牌简介</a><a href=\"#scenes\">使用场景</a><a href=\"#plans\">套餐</a><a href=\"#guide\">操作说明</a><a href=\"#download\">客户端下载</a><a href=\"#faq\">常见问题</a></nav></header><section id=\"about\"><h2>品牌简介</h2><p>clash下载面向需要稳定访问境外网站、同步资料或观看已授权流媒体的用户。服务由订阅流量、可用线路和对应系统的客户端组成，而不是单独一个安装包。</p><p>基础线路适合浏览和轻量办公；旗舰版增加流媒体解锁与游戏向专线优化；团队版提高设备数量和流量上限，并提供路由定制入口。具体可用节点会随维护窗口调整，购买前应以套餐所列流量、设备数和支持范围为准。</p></section><section id=\"scenes\"><h2>使用场景</h2><h3>远程办公与资料同步</h3><p>需要打开海外协作文档、代码托管或邮箱时，可先连接普通或专线节点，再进行上传下载。大文件更适合在流量充足的套餐内完成。</p><h3>学习与公开资料查阅</h3><p>查阅公开课程、文档和学术页面时，选择延迟较稳定的线路即可。若页面本身需要登录，仍应使用你自己的账号，不要把订阅链接交给他人。</p><h3>流媒体与游戏</h3><p>基础版提供基础流媒体能力。需要更多地区内容或游戏优化时，再看旗舰版的全节点解锁和 IPLC 专线说明。解锁结果受片源地区策略影响，不能理解为所有平台永久可用。</p></section><section id=\"plans\"><h2>套餐与流量</h2><div class=\"grid\"><article class=\"card\"><h3>基础版</h3><p class=\"price\">¥15/月</p><p class=\"subprice\">按年付仅需 ¥150/年</p><ul><li>每月 100GB 极速流量</li><li>支持 3 台设备同时在线</li><li>解锁基础流媒体</li><li>普通线路节点池</li></ul></article><article class=\"card featured\"><h3>旗舰版</h3><p class=\"price\">¥35/月</p><p class=\"subprice\">按年付仅需 ¥350/年</p><ul><li>每月 300GB 极速流量</li><li>支持 5 台设备同时在线</li><li>全节点原生流媒体解锁</li><li>IPLC 专线游戏加速优化</li><li>7x24 优先工单支持</li></ul></article><article class=\"card\"><h3>团队版</h3><p class=\"price\">¥85/月</p><p class=\"subprice\">按年付仅需 ¥850/年</p><ul><li>每月 1000GB 极速流量</li><li>支持 20 台设备同时在线</li><li>VIP 专属高带宽节点</li><li>支持企业定制路由</li><li>专属客户经理服务</li></ul></article></div><p class=\"note\">年付价格按上述套餐一次性计算，不另设隐藏加价。流量按自然月统计，用尽后可等待下个周期或联系客服处理，不会在页面外自动升级。</p></section><section id=\"guide\"><h2>操作说明</h2><p>按下面五步完成首次使用。每一步都可以从本页锚点返回，无需跳转到站外页面。</p><div class=\"steps\"><article class=\"step\"><h3>确认套餐</h3><p>先按设备数量和每月流量选择基础版、旗舰版或团队版。多人共用或需要定制路由时再考虑团队版。</p></article><article class=\"step\"><h3>准备订阅</h3><p>开通后保存订阅地址，并单独存放。订阅地址相当于线路入口，不要公开张贴或转发到群聊。</p></article><article class=\"step\"><h3>获取客户端</h3><p>到本页<a href=\"#download\">客户端下载</a>按 Windows、macOS、Android 或 iOS 查看对应说明，只安装与当前系统匹配的版本。</p></article><article class=\"step\"><h3>导入并选择线路</h3><p>在客户端中导入订阅，更新节点后选择一个普通线路做首次连接。需要流媒体或游戏优化时，再改用套餐包含的对应节点。</p></article><article class=\"step\"><h3>检查是否可用</h3><p>打开一个常用网页确认可以访问。若失败，先核对系统时间、订阅是否过期、设备数是否超限，再切换同地区的另一条线路。</p></article></div></section><section id=\"download\"><h2>客户端下载</h2><p>clash下载的客户端入口按系统分列。安装包与订阅是两件事情：客户端负责连接，订阅负责提供线路与流量。</p><h3 id=\"win\">Windows</h3><p>使用桌面安装包，导入订阅后允许其通过系统网络提示。公司电脑若有终端管理策略，需先得到设备管理人的同意。</p><h3 id=\"mac\">macOS</h3><p>安装后若系统提示来自未允许的开发者，应在系统设置中确认来源，而不是关闭全部安全保护。</p><h3 id=\"android\">Android</h3><p>安装对应客户端后授予网络权限，再导入订阅。不要同时开启多个加速器，以免规则互相覆盖。</p><h3 id=\"ios\">iOS</h3><p>按页面所列客户端说明完成安装与订阅导入。系统描述文件或网络权限以设备实际提示为准。</p><p><a class=\"btn\" href=\"#faq\">下载后仍有疑问，先看常见问题</a></p></section><section id=\"faq\"><h2>常见问题</h2><details><summary>clash下载和单独的加速器有什么区别？</summary><p>clash下载同时说明客户端和机场订阅。客户端是连接工具，订阅决定流量、设备数和可选线路。只安装客户端而没有有效订阅，不能获得套餐中的节点。</p></details><details><summary>官网下载应该看哪里？</summary><p>以本页客户端下载一节为准，按 Windows、macOS、Android、iOS 分别查看。不要使用来源不明的压缩包，也不要把订阅地址粘贴到陌生人提供的页面。</p></details><details><summary>基础版、旗舰版、团队版怎么选？</summary><p>3 台以内设备、每月约 100GB，选基础版。需要 300GB、5 台设备、流媒体解锁和游戏专线优化，选旗舰版。20 台设备、1000GB 或企业路由，选团队版。</p></details><details><summary>年付金额是否就是页面写的价格？</summary><p>是。基础版按年付 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，对应每月 ¥15、¥35 和 ¥85 的套餐。没有额外的评分折扣或隐藏席位费。</p></details><details><summary>连接失败时先检查什么？</summary><p>依次检查订阅是否过期、本月流量是否用完、同时在线设备是否超过套餐上限、系统时间是否正确，以及是否误开了另一个代理工具。之后再更换节点重试。</p></details><details><summary>订阅链接可以分享吗？</summary><p>不建议。订阅会计入你的设备数和流量。团队使用应走团队版的设备额度，并由管理人分配，而不是公开链接。</p></details><details><summary>流媒体或游戏一定能加速成功吗？</summary><p>旗舰版包含全节点原生流媒体解锁和 IPLC 专线游戏优化，但平台地区策略、游戏服务器和当地网络都会影响结果。若一条线路不可用，可更换套餐范围内的其他节点，或通过优先工单询问。</p></details></section><footer><p>clash下载提供机场订阅、客户端下载与网络加速的使用说明。套餐功能以本页列明的流量、设备数和服务范围为准。</p><p><a href=\"#about\">返回简介</a> · <a href=\"#plans\">查看套餐</a> · <a href=\"#download\">客户端下载</a></p></footer><section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>",
+          "hash": "39bca8442f79d3cd7622dd115b9e1df3fda9b609ad79c5fa6853306b53cc2d9d",
+          "seo": {
+            "title": "clash下载｜客户端下载、机场订阅与网络加速说明",
+            "keywords": "clash下载,clash下载机场,clash下载VPN,机场订阅,客户端下载,网络加速,加速器,官网下载",
+            "description": "clash下载介绍机场订阅、客户端获取与网络加速的使用方式，说明基础版、旗舰版和团队版的流量与设备差异，并给出分步操作与常见问题。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "donglanrc.cn",
+    "host": "p-9b9ac08467.donglanrc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "1a1bbef18ac1a04f46b80d19dd753b1237c5e9e3c15c56545c17daa77b20adde",
+    "sitemap.xml": "dcb9b451556e39305bd11f39fe957af9752723fafcc5b8f242e3805b2d03f859",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "835f9f71fc0c538e7f334bd07994f50af95ab64e9b1419518a4133e105c8aeb2",
+    "robots.txt": "490f90fc6cef61a5562ca55ff74e7d36ac7fe07f8f81b0d4a33c51514d0a0479",
+    "367e735aa9d3871d8cd6782160194877.txt": "cf7b5dd14f9a5c3aaadfb4a9bd6e4f5c97ae8f61d3016d34259785f5c8645690"
+  },
+  "revision": "8918b9c2a1951130bed3a57b362611eb288e935b07d86a0c32bed3d7781c7dd3"
+}
